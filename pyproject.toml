@@ -1,0 +1,20 @@
+[project]
+name = "business-catalog"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Sergey Postnikov",email = "ser.post2017@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard] (>=0.119.1,<0.120.0)",
+    "mypy (>=1.18.2,<2.0.0)",
+    "sqlmodel (>=0.0.27,<0.0.28)",
+    "alembic (>=1.17.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
